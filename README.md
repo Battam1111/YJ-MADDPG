@@ -1,8 +1,9 @@
 # HGAM — Heterogeneous Graph Attention MARL for UAV Coordination
 
-Source code for the IEEE TVT submission *Breaking the Pre-Planning Barrier:
-Adaptive Real-Time Coordination of Heterogeneous UAVs* (VT-2025-07369,
-Major Revision in progress).
+Source code for *Breaking the Pre-Planning Barrier: Adaptive Real-Time
+Coordination of Heterogeneous UAVs*, IEEE Transactions on Vehicular Technology,
+2026 ([DOI](https://doi.org/10.1109/TVT.2026.3735334),
+[arXiv](https://arxiv.org/abs/2501.14488)).
 
 ## Layout
 
@@ -49,9 +50,7 @@ This repository was consolidated from 4 redundant codebases
 (`hcanet-3.27_maddpg`, `hcanet-3.27_maddpg_old`,
 `hcanet-3.27_maddpg-MAAC`, `HGAT-MADDPG_ver2`) totaling 2.8 GB into
 a single canonical package. The 3 hcanet variants are frozen under
-`_archive/` for traceability. A full pre-refactor snapshot is at
-`/home/star/Yanjun/MADrones_backup_2026-05-11.tar.gz` (outside the
-repository).
+`_archive/` for traceability.
 
 ## Branches
 
